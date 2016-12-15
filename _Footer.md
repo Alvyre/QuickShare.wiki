@@ -1,0 +1,1 @@
+©Quickshare 2016-2017 - [Contact](mailto:contact@quickshare.info?subject=[Contact QuickShare WIKI])
