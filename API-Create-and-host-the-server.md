@@ -21,18 +21,18 @@ For Quickshare, we will add the packages described below:
 	var cookieParser 	= require('cookie-parser');
 	var cron 			= require('node-cron');
 
-These packages are required to make the server working.
-**Express** will help us to serve what we want easily, it is the core of our API.
-**Mongoose** will help us to establish a contact with our mongoDB.
-**Morgan** logs every requests to the API. Logs are very important, first to detect bugs and then to learn about the usage of the application.
-**Bodyparser** handles the informations from POST requests for express 4.
-**Method-override** simulates DELETE and PUT requests for express 4.
-**Http (or Https)** is used to create the server.
-**Fs** is a library to open easily and simply files.
-**Io** allows us to establish a virtual link between the users and the API. We can notice users of every change in real time.
-**Cors** is a library to handle CORS requests (Cross Origin Ressources Sharing).
-**CookieParser** is a middleware used to handle cookies and signed cookies for Express 4.
-**Cron** is a library to create CRON tasks.
+These packages are required to make the server working.<br/>
+**Express** will help us to serve what we want easily, it is the core of our API.<br/>
+**Mongoose** will help us to establish a contact with our mongoDB.<br/>
+**Morgan** logs every requests to the API. Logs are very important, first to detect bugs and then to learn about the usage of the application.<br/>
+**Bodyparser** handles the informations from POST requests for express 4.<br/>
+**Method-override** simulates DELETE and PUT requests for express 4.<br/>
+**Http (or Https)** is used to create the server.<br/>
+**Fs** is a library to open easily and simply files.<br/>
+**Io** allows us to establish a virtual link between the users and the API. We can notice users of every change in real time.<br/>
+**Cors** is a library to handle CORS requests (Cross Origin Ressources Sharing).<br/>
+**CookieParser** is a middleware used to handle cookies and signed cookies for Express 4.<br/>
+**Cron** is a library to create CRON tasks.<br/>
 
 Note that the order and requires may change if you want to use **HTTPS** server. In order to do this please refer to the ***serverHTTPS.js*** file.
 
