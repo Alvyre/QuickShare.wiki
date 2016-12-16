@@ -1,6 +1,3 @@
-Routes
-======
-
 Prerequisites and Configuration
 --------
 First, we need to require some packages and files to make it work properly:
