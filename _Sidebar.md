@@ -3,4 +3,5 @@
         + [Overview](https://github.com/Arctic76/QuickShare/wiki/API-Overview)
         + [Create and host the server](https://github.com/Arctic76/QuickShare/wiki/API-Create-and-host-the-server)
         + [Routes](https://github.com/Arctic76/QuickShare/wiki/API-Routes)
+        + [Controller](https://github.com/Arctic76/QuickShare/wiki/API-Controller)
  
