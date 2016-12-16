@@ -145,9 +145,11 @@ At the end you should have a ***config.js*** file like below:
             cookieSecret: <your_cookieParser_secretKey>,
             domain: <your_domain_for_setCookie>,
             whitelist: [<Array of authorized domains],
-            infoTTL: <value>,                            // in days
+            infoTTL: <value>,
             //Only for HTTPS server
             ca: 'PATH/example_com.ca-bundle',
             key: 'PATH/example_com.key',
             cert: 'PATH/example_com.crt'
 	};
+
+In this final file you will find lines we don't talk about, most of them are secret phrases for applications like google reCAPTCHA or infoTTL which is the maximum date expiry date after the beginning date (in days).
