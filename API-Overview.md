@@ -129,3 +129,25 @@ the path of the database is defined the ***config.js*** file like below:
 	};
 
 To see the structure of the database click here: [MongoDB models](#)
+
+**In short**
+
+At the end you should have a ***config.js*** file like below:
+
+***config/config.js***
+
+    'use strict';
+    
+    module.exports = {
+            database : <your_database_url>,
+            secret: <your_JWT_secretKey>,
+            googleSecret: <your_G-recaptcha_secretKey>,
+            cookieSecret: <your_cookieParser_secretKey>,
+            domain: <your_domain_for_setCookie>,
+            whitelist: [<Array of authorized domains],
+            infoTTL: <value>,                            // in days
+            //Only for HTTPS server
+            ca: 'PATH/example_com.ca-bundle',
+            key: 'PATH/example_com.key',
+            cert: 'PATH/example_com.crt'
+	};
