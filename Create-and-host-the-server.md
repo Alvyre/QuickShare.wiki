@@ -119,6 +119,10 @@ Then we set the cors middleware and applies it to all the following routes.
 The first line redirect all requests to our router.
 The second one handle default route (404 not found).
 
+
+----------
+
+
 Sockets and CRON
 ----------------
 
@@ -137,6 +141,10 @@ When an user will connect to the api the server will be noticed.
 	});
 
 This CRON task is executed every 30 min.
+
+
+----------
+
 
 Finally, Start the server
 -------------------------
