@@ -32,25 +32,25 @@ Different routes
 ----------------
 These are all the routes the API handles:
 
-	'api/user/register'          (POST)
-	'api/user/login'             (POST)
-	'api/infos'                  (GET)
+	'api/user/register'          (POST)    //Register new user
+	'api/user/login'             (POST)    //Login user
+	'api/infos'                  (GET)     //Get all the information
 
 	//From here need valid token
-	'api/infos'                  (POST)
-	'api/infos/user/:id'         (GET)
-	'api/infos/id/:id'           (GET)
-	'api/infos/update/:id'       (POST)
-	'api/infos/delete/:id'       (DELETE)
-	'api/infos/:id/join'         (POST)
-	'api/info/:id/leave'         (POST)
-	'api/infos/:id/:votetype'    (POST)
-	'api/users'                  (GET)
-	'api/user/id/:id'            (GET)
-	'api/user/name/:name'        (GET)
-	'api/user/myprofile'         (GET)
-	'api/user/update'            (POST)
-	'api/user/delete'            (DELETE)
+	'api/infos'                  (POST)    //Add a new information
+	'api/infos/user/:id'         (GET)     //Get all the information related to the userID)
+	'api/infos/id/:id'           (GET)     //Get an information by its ID
+	'api/infos/update/:id'       (POST)    //Update an information by its ID
+	'api/infos/delete/:id'       (DELETE)  //Delete an information by its ID
+	'api/infos/:id/join'         (POST)    //Join an Event by its ID
+	'api/info/:id/leave'         (POST)    //Leave an Event by its ID
+	'api/infos/:id/:votetype'    (POST)    //Add a vote on an info by its ID
+	'api/users'                  (GET)     //Get all users
+	'api/user/id/:id'            (GET)     //Get a user by its ID
+	'api/user/name/:name'        (GET)     //Get a user by its username
+	'api/user/myprofile'         (GET)     //Get the profile of the connected user
+	'api/user/update'            (POST)    //Update user information
+	'api/user/delete'            (DELETE)  //Delete the connected user
 
 
 ----------
