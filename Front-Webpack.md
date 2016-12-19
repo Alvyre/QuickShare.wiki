@@ -107,8 +107,8 @@ We will separate the file for a better understanding.
 	    filename: 'build.js'
 	  },
 
-This part define the entry point of the application. the main javascript file. Here we target our *main.js* file present in the folder *src/*. <br>
-The output tells us where the final file will be written. The path is automatically resolved thanks to the path library. **Public path** and **filename** mean that when you will build your final application, you'll find a folder "dist" in your root folder (in our case "Front") with inside the file *build.js* containing everything you've made. Yes the entire application into one file! For example our *build.js* weights about **6 mo** when we build it.<br>
+This part define the entry point of the application. the main javascript file. Here we target our ***main.js*** file present in the folder *src/*. <br>
+The output tells us where the final file will be written. The path is automatically resolved thanks to the path library. **Public path** and **filename** mean that when you will build your final application, you'll find a folder "dist" in your root folder (in our case "Front") with inside the file *build.js* containing everything you've made. Yes, the entire application into one file! For example our *build.js* weights about **6 mo** when we build it.<br>
 
 	plugins:[
 	    new webpack.ProvidePlugin({   
@@ -118,7 +118,7 @@ The output tells us where the final file will be written. The path is automatica
 	    })
 	],
 
-This part defines the different plugins of the project and how to call them. We have only jQuery here. Basically these lines tell the app that when '$', 'jQuery' or 'jquery' is used in the code, we request the jQuery package we have. Without these lines our jQuery package (installed with node) will be not recognized.<br>
+This part defines the different plugins of the project and how to call them. We have only jQuery here. Basically these lines tell the app, we request the jQuery package we installed with node, when '$', 'jQuery' or 'jquery' is used in the code. Without these lines our jQuery package will be not recognized.<br>
 If you use CDN link to use jQuery, you don't need it, but it will add an overload cost to the user to get it.
 
 	  module: {
