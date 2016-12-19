@@ -69,9 +69,9 @@ Some options are available and are present in the config.js file. here is an exa
             domain: <your_domain_for_setCookie>,
     };
 
-**COORS**
+**CORS**
 
-This API handles COORS requests and preflight requests. You can define some options and a whitelist in the config file. Here is an example of the needed code for coors requests:
+This API handles CORS requests and preflight requests. You can define some options and a whitelist in the config file. Here is an example of the needed code for CORS requests:
 
 
 ----------
