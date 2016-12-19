@@ -133,7 +133,7 @@ Here we set the socket and the cron task to clean old information.
 	console.log('a user connected');
 	});
 
-When an user will connect to the api the server will be noticed.
+When a user will connect to the api the server will be noticed.
 
 	cron.schedule('30 * * * *', function(){
 	console.log('//////// Start Cleaning.. ////////');
