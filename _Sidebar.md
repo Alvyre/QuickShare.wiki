@@ -9,5 +9,6 @@
         + [Info Model](https://github.com/Arctic76/QuickShare/wiki/API-Info-Model)
         + [User Model](https://github.com/Arctic76/QuickShare/wiki/API-User-Model)
         + [Vote Model](https://github.com/Arctic76/QuickShare/wiki/API-Vote-Model)
+        + [Cleaner Task](https://github.com/Arctic76/QuickShare/wiki/API-Cleaner-Function)
 
  
