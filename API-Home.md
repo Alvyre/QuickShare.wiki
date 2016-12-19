@@ -20,5 +20,5 @@ You can choose directly via the menu on the right or click on the links below:
     + [Vote Model](https://github.com/Arctic76/QuickShare/wiki/API-Vote-Model)
     + [Cleaner Task](https://github.com/Arctic76/QuickShare/wiki/API-Cleaner-Function)
 
-***Note:*** *Each page describe a specific file or feature. to see the entire project please refer to the files available in the GIT project.*
+***Note:*** *Each page describes a specific file or feature. to see the entire project please refer to the concerning files available in the GIT project.*
 
