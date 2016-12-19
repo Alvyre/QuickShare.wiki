@@ -18,7 +18,7 @@ Features & Technologies
 
  - Node.js, Express.js
  - Cookieparser middleware
- - COORS
+ - CORS
  - CRON
  - JWT
  - Socket.io
