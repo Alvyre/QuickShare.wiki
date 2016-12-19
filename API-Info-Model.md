@@ -58,7 +58,8 @@ Define the schema
 - *VoteCount*
 	- Type: Number, default: 0
 
-Some of these attributes are specific for a certain category of information, like *Userlist, Userlimite, AcceptOverload*. Here we defined the global schema of an information. We will handle particular cases after with methods or with the ***Controller*** class.
+Some of these attributes are specific for a certain category of information, like *Userlist, Userlimite, AcceptOverload*.<br>
+Here we defined the global schema of an information. We will handle particular cases after with methods or with the ***Controller*** class.<br>
 So to define our schema using mongoose, we have to write this:
 
     var Schema 		= mongoose.Schema;
@@ -79,8 +80,7 @@ So to define our schema using mongoose, we have to write this:
 		voteCount		: { type: Number, default: 0}
 	});
 
-As you probably noticed, we added some restrictions to our schema (*required, default values, type, etc..*). This is to force a good usage for the data stockage. If one of these restrictions is not respected, mongoose will emit an error and won't perform any action.
-
+As you probably noticed, we added some restrictions to our schema (*required, default values, type, etc..*). This is to force a good usage for the data stockage. If one of these restrictions is not respected, mongoose will emit an error and won't perform any action.<br><br>
 We can also define some methods for this model. For this project we defined 5 methods which are basically helpers to handle datas or to get datas rapidly and easily:
 
 
