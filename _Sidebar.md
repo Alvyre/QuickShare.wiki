@@ -10,5 +10,7 @@
         + [User Model](https://github.com/Arctic76/QuickShare/wiki/API-User-Model)
         + [Vote Model](https://github.com/Arctic76/QuickShare/wiki/API-Vote-Model)
         + [Cleaner Task](https://github.com/Arctic76/QuickShare/wiki/API-Cleaner-Function)
-
+    + [Front]
+        + [Overview](https://github.com/Arctic76/QuickShare/wiki/Front-Overview)
+        + [Webpack](https://github.com/Arctic76/QuickShare/wiki/Front-Webpack)
  
