@@ -1,7 +1,7 @@
 ## Navigation
 
 + [Home](https://github.com/Arctic76/QuickShare/wiki)
-    + API
+    + [API](https://github.com/Arctic76/QuickShare/wiki/API-Home)
         + [Overview](https://github.com/Arctic76/QuickShare/wiki/API-Overview)
         + [Create and host the server](https://github.com/Arctic76/QuickShare/wiki/API-Create-and-host-the-server)
         + [Routes](https://github.com/Arctic76/QuickShare/wiki/API-Routes)
