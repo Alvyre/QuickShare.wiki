@@ -26,7 +26,7 @@ Configuration file
 If you want to modify the webpack configuration, let us help you! We will explain the content of this file. It is a basic webpack file with few modifications, if you are familiar with webpack you will survive. <br>
 For the moment at least ;).
 
-We will separate the file to a better understanding.
+We will separate the file for a better understanding.
 
 ***Full file webpack.config.js:***
 
