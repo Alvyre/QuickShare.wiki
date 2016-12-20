@@ -2,7 +2,7 @@ HTTP or HTTPS?
 --------------
 
 By default the local dev server is using HTTP (port 80). You can use the HTTPS by changing the port to 443.
-You will need to provide a valid certificat or to generate one for developpment purposes. <br><br>
+You will need to provide a valid certificat or to generate one for development purposes. <br><br>
 You can find more information to generate your certificat [here](https://www.sitepoint.com/how-to-use-ssltls-with-node-js/) (Online - 12/19/2016).
 
 These are the lines to change:
