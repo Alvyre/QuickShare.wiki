@@ -13,4 +13,5 @@
     + [Front]
         + [Overview](https://github.com/Arctic76/QuickShare/wiki/Front-Overview)
         + [Webpack](https://github.com/Arctic76/QuickShare/wiki/Front-Webpack)
+        + [Vue instance & Routes](https://github.com/Arctic76/QuickShare/wiki/Front-Vue-instance-&-Routes)
  
